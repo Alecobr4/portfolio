@@ -1,1 +1,18 @@
 @import 'tailwindcss';
+@import './fonts.css';
+@import './tokens.css';
+
+@layer base {
+  body {
+    background: var(--canvas);
+    color: var(--foreground);
+    font-family: var(--type-body);
+    font-size: var(--size-body);
+    line-height: var(--leading-body);
+  }
+
+  :focus-visible {
+    outline: var(--focus-width) solid var(--focus);
+    outline-offset: var(--focus-offset);
+  }
+}
